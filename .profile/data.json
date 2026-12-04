@@ -1,0 +1,289 @@
+{
+ "key": "36e9bfad",
+ "stars": 0,
+ "contributions": 152,
+ "repos": 11,
+ "followers": 0,
+ "languages": [
+  [
+   "HTML",
+   775766
+  ],
+  [
+   "TypeScript",
+   315602
+  ],
+  [
+   "CSS",
+   207364
+  ],
+  [
+   "Python",
+   125712
+  ],
+  [
+   "Rust",
+   123153
+  ],
+  [
+   "JavaScript",
+   79670
+  ],
+  [
+   "PHP",
+   4809
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "Pacman-IA-DQN",
+   "url": "https://github.com/Alejopek/Pacman-IA-DQN",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Sys-Dashboard-",
+   "url": "https://github.com/Alejopek/Sys-Dashboard-",
+   "text": "Panel de monitoreo del sistema en tiempo real",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Pagina-Own",
+   "url": "https://github.com/Alejopek/Pagina-Own",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Projecto-Grupal-TP-Estatica",
+   "url": "https://github.com/Alejopek/Projecto-Grupal-TP-Estatica",
+   "text": "TP Grupal Estatica",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Sonora",
+   "url": "https://github.com/Alejopek/Sonora",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Linkyproc",
+   "url": "https://github.com/Alejopek/Linkyproc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Pacman-IA-DQN",
+   "url": "https://github.com/Alejopek/Pacman-IA-DQN",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Pagina-Own",
+   "url": "https://github.com/Alejopek/Pagina-Own",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Alejopek",
+   "url": "https://github.com/Alejopek/Alejopek",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Sys-Dashboard-",
+   "url": "https://github.com/Alejopek/Sys-Dashboard-",
+   "text": "Panel de monitoreo del sistema en tiempo real",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Proyecto_Grupal_Aviles",
+   "url": "https://github.com/Alejopek/Proyecto_Grupal_Aviles",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Projecto-Grupal-TP-Estatica",
+   "url": "https://github.com/Alejopek/Projecto-Grupal-TP-Estatica",
+   "text": "TP Grupal Estatica",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Zuculini",
+   "url": "https://github.com/Alejopek/Zuculini",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Alejo_Diaz_Evaluac-in",
+   "url": "https://github.com/Alejopek/Alejo_Diaz_Evaluac-in",
+   "text": "Evaluación 5to 3ra",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "tp-bibliografia-diaz",
+   "url": "https://github.com/Alejopek/tp-bibliografia-diaz",
+   "text": "Alumno: Diaz Alejo | Grupo: 5to 3ra",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}
