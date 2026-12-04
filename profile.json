@@ -110,7 +110,7 @@
     ]
   },
   "projects": {
-    "source": "manual",
+    "source": "pinned",
     "repos": [
       "tiny-weather",
       "echo-bot",
