@@ -8,6 +8,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
+<a href="https://github.com/Alejopek/Pacman-IA-DQN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pacman-ia-dqn-dark.svg"><img src="assets/project-pacman-ia-dqn-light.svg" width="49%" alt="Pacman-IA-DQN"></picture></a>&nbsp;<a href="https://github.com/Alejopek/Sys-Dashboard-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sys-dashboard-dark.svg"><img src="assets/project-sys-dashboard-light.svg" width="49%" alt="Sys-Dashboard-"></picture></a>
+
+<a href="https://github.com/Alejopek/Pagina-Own"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pagina-own-dark.svg"><img src="assets/project-pagina-own-light.svg" width="49%" alt="Pagina-Own"></picture></a>&nbsp;<a href="https://github.com/Alejopek/Projecto-Grupal-TP-Estatica"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projecto-grupal-tp-estatica-dark.svg"><img src="assets/project-projecto-grupal-tp-estatica-light.svg" width="49%" alt="Projecto-Grupal-TP-Estatica"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
