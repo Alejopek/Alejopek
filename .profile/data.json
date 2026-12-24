@@ -1,13 +1,13 @@
 {
- "key": "93be369a",
+ "key": "5aae97e6",
  "stars": 1,
  "contributions": 197,
- "repos": 12,
+ "repos": 9,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   775766
+   724259
   ],
   [
    "Rust",
@@ -19,7 +19,7 @@
   ],
   [
    "CSS",
-   228420
+   226000
   ],
   [
    "Python",
@@ -27,11 +27,11 @@
   ],
   [
    "JavaScript",
-   80812
+   79465
   ],
   [
-   "PHP",
-   4809
+   "Mako",
+   438
   ]
  ],
  "days": [
@@ -128,9 +128,13 @@
    {
     "c": 13,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -168,12 +172,12 @@
    "topics": []
   },
   {
-   "name": "Projecto-Grupal-TP-Estatica",
-   "url": "https://github.com/Alejopek/Projecto-Grupal-TP-Estatica",
-   "text": "TP Grupal Estatica",
+   "name": "Luminaria-",
+   "url": "https://github.com/EnzoPatino/Luminaria-",
+   "text": "",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": []
   }
  ],
@@ -242,15 +246,6 @@
    "topics": []
   },
   {
-   "name": "Proyecto_Grupal_Aviles",
-   "url": "https://github.com/Alejopek/Proyecto_Grupal_Aviles",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
    "name": "Projecto-Grupal-TP-Estatica",
    "url": "https://github.com/Alejopek/Projecto-Grupal-TP-Estatica",
    "text": "TP Grupal Estatica",
@@ -266,24 +261,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "Alejo_Diaz_Evaluac-in",
-   "url": "https://github.com/Alejopek/Alejo_Diaz_Evaluac-in",
-   "text": "Evaluación 5to 3ra",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "tp-bibliografia-diaz",
-   "url": "https://github.com/Alejopek/tp-bibliografia-diaz",
-   "text": "Alumno: Diaz Alejo | Grupo: 5to 3ra",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
    "topics": []
   }
  ]
