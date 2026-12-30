@@ -1,7 +1,7 @@
 {
- "key": "e143ece1",
+ "key": "3a1174c2",
  "stars": 1,
- "contributions": 273,
+ "contributions": 493,
  "repos": 11,
  "followers": 0,
  "languages": [
@@ -14,6 +14,14 @@
    724259
   ],
   [
+   "Kotlin",
+   386365
+  ],
+  [
+   "C",
+   322937
+  ],
+  [
    "TypeScript",
    315602
   ],
@@ -23,15 +31,7 @@
   ],
   [
    "Python",
-   129436
-  ],
-  [
-   "JavaScript",
-   79465
-  ],
-  [
-   "Mako",
-   438
+   187072
   ]
  ],
  "days": [
@@ -121,12 +121,12 @@
     "today": false
    },
    {
-    "c": 51,
+    "c": 154,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 117,
     "day": 30,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 7
  },
  "pins": [
@@ -190,11 +190,20 @@
   {
    "name": "Aesy",
    "url": "https://github.com/Alejopek/Aesy",
-   "text": "",
+   "text": "Your phone and your PC, connected. Notifications, files, clipboard, music and a touchpad between Android and Linux, over your own network. Written in Blood.",
    "fork": false,
    "stars": 0,
-   "language": null,
-   "topics": []
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "blood",
+    "hyprland",
+    "kde-connect",
+    "linux",
+    "material-you",
+    "sync",
+    "wayland"
+   ]
   },
   {
    "name": "PrismBridge",
