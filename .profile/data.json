@@ -1,6 +1,6 @@
 {
- "key": "5a847f17",
- "stars": 1,
+ "key": "83d75de7",
+ "stars": 2,
  "contributions": 532,
  "repos": 11,
  "followers": 0,
@@ -196,6 +196,15 @@
  ],
  "all": [
   {
+   "name": "Caelestia-Obsidian",
+   "url": "https://github.com/Alejopek/Caelestia-Obsidian",
+   "text": "Obsidian Caelestia Theme",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
    "name": "Sys-Dashboard-",
    "url": "https://github.com/Alejopek/Sys-Dashboard-",
    "text": "A Material You-inspired fluid glass native Linux desktop system monitor written in Rust",
@@ -229,15 +238,6 @@
    "fork": false,
    "stars": 0,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "Caelestia-Obsidian",
-   "url": "https://github.com/Alejopek/Caelestia-Obsidian",
-   "text": "Obsidian Caelestia Theme",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
    "topics": []
   },
   {
