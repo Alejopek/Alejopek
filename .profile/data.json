@@ -1,5 +1,5 @@
 {
- "key": "1309fb43",
+ "key": "5a847f17",
  "stars": 1,
  "contributions": 532,
  "repos": 11,
@@ -167,15 +167,6 @@
    "topics": []
   },
   {
-   "name": "Pagina-Own",
-   "url": "https://github.com/Alejopek/Pagina-Own",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "Luminaria-",
    "url": "https://github.com/EnzoPatino/Luminaria-",
    "text": "",
@@ -183,6 +174,24 @@
    "stars": 0,
    "language": "JavaScript",
    "topics": []
+  },
+  {
+   "name": "Aesy",
+   "url": "https://github.com/Alejopek/Aesy",
+   "text": "Your phone and your PC, connected. Notifications, files, clipboard, music and a touchpad between Android and Linux, over your own network. Written in Blood.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "blood",
+    "hyprland",
+    "kde-connect",
+    "linux",
+    "material-you",
+    "sync",
+    "wayland"
+   ]
   }
  ],
  "all": [
